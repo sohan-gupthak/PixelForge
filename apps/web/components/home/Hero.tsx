@@ -32,10 +32,11 @@ export function Hero() {
           >
             {/* <TrustedBy /> */}
 
-            <section className="relative">
+            {/* carousel section */}
+            {/* <section className="relative">
               <div className="absolute rounded-3xl inset-0 dark:bg-gradient-to-b from-transparent via-black/5 to-black/20 pointer-events-none" />
               <ImageCarousel />
-            </section>
+            </section> */}
 
             <HowItWorks />
 
